@@ -1,7 +1,7 @@
 name: LofiBox
 version: '${project.version}'
 main: dev.lofibox.LofiBox
-api-version: '26.3'
+api-version: '26.4'
 description: A configurable mystery box / crate plugin.
 authors: [ Lord-Lofi ]
 
