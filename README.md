@@ -1,6 +1,6 @@
 # LofiBox
 
-A configurable mystery box / crate plugin for Paper 1.21.x.
+A configurable mystery box / crate plugin for Paper 26.4.
 
 Players right-click a physical crate item to trigger a CSGO-style spin animation, then receive a randomly weighted reward — complete with custom actions, sounds, and fireworks.
 
@@ -38,7 +38,8 @@ Players right-click a physical crate item to trigger a CSGO-style spin animation
 
 | Dependency | Required |
 |---|---|
-| Paper 1.21.x | ✅ Yes |
+| Paper 26.4 | ✅ Yes |
+| Java 25 | ✅ Yes |
 | PlaceholderAPI | ❌ Optional |
 | HeadDatabase | ❌ Optional |
 | LuckPerms | ❌ Optional (uses standard Bukkit permissions) |
