@@ -30,3 +30,10 @@ jobs:
 
       - name: Build
         run: mvn -B -ntp package
+
+      - name: Upload the plugin JAR
+        uses: actions/upload-artifact@v7
+        with:
+          name: LofiBox
+          path: target/LofiBox-*.jar
+          if-no-files-found: error
