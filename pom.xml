@@ -72,6 +72,17 @@
             <artifactId>EssentialsXDiscord</artifactId>
             <version>2.21.2</version>
             <scope>provided</scope>
+            <!-- EssentialsXDiscord's pom lists the libraries it bundles in its own jar
+                 (JDA, Jackson, org.json, emoji-java, discord-webhooks) and an old Paper
+                 API. LofiBox only uses its DiscordService/MessageType API, so don't pull
+                 that tree in: it isn't LofiBox's, and it filled the dependency graph
+                 with alerts for libraries LofiBox never ships or calls. -->
+            <exclusions>
+                <exclusion>
+                    <groupId>*</groupId>
+                    <artifactId>*</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
     </dependencies>
 
